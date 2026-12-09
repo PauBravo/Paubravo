@@ -1,0 +1,56 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}body{width:2040px;height:1000px;background:#0F0B1A;font-family:Inter,Arial,sans-serif;position:relative;overflow:hidden}
+.board{position:absolute;left:90px;top:110px;width:1420px;height:780px;background:#141018;border-radius:26px;box-shadow:0 20px 60px #000a,inset 0 0 0 3px #2a2233}
+.rail{position:absolute;left:90px;width:1420px;height:46px;background:repeating-linear-gradient(90deg,#1f1a26 0 6px,#231d2b 6px 12px);border-top:1px solid #2f2738;border-bottom:1px solid #08060c}
+.p{position:absolute;width:270px;height:270px;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px #000c}
+.p img{width:100%;height:100%;object-fit:cover}
+.g{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;border:2px solid #3a3346}
+.g .scr{width:150px;height:70px;border-radius:8px}
+.g b{font-size:26px;letter-spacing:.04em}.g i{font-style:normal;font-size:16px;opacity:.7;letter-spacing:.2em}
+.g .sw{width:60px;height:60px;border-radius:50%;background:radial-gradient(#ccc,#777);box-shadow:inset 0 -4px 6px #0006}
+.n{position:absolute;width:64px;height:64px;border-radius:50%;background:#F2EEF7;color:#0F0B1A;font-weight:800;font-size:34px;display:flex;align-items:center;justify-content:center;border:4px solid #0F0B1A;box-shadow:0 0 0 3px #E8B04B}
+.lab{position:absolute;width:270px;text-align:center;color:#F2EEF7;font-size:19px;font-weight:600}
+.lab span{display:block;color:#A59FB3;font-weight:400;font-size:15px;letter-spacing:.2em;text-transform:uppercase;margin-top:3px}
+.io{position:absolute;color:#E8B04B;font-size:18px;letter-spacing:.3em;font-weight:600}
+h1{position:absolute;left:90px;top:34px;color:#F2EEF7;font-weight:300;font-size:36px;letter-spacing:.2em}h1 b{color:#E8B04B;font-weight:300}
+</style></head><body>
+<h1>LA PEDALERA DE <b>AUREA SOLAR</b></h1>
+<div class="board"></div>
+<div class="rail" style="top:300px"></div><div class="rail" style="top:690px"></div>
+<svg width="2040" height="1000" style="position:absolute;left:0;top:0">
+<path d="M1600 800 Q1530 735 1450 735 M1240 735 H1110 M920 735 H790 M600 735 H470 M290 735 Q220 735 220 600 Q220 520 290 345 M470 345 H600 M790 345 H920 M1110 345 Q1400 345 1640 345" fill="none" stroke="#D4187A" stroke-width="9" stroke-linecap="round"/>
+</svg>
+<!-- fila inferior, derecha a izquierda: 1..4 -->
+<div class="p g" style="left:1180px;top:600px;background:#18171c;color:#eee"><div class="scr" style="background:#0a2a1a;color:#4f6;font:700 40px monospace;display:flex;align-items:center;justify-content:center">E</div><b>PT-100</b><i>FENDER</i><div class="sw"></div></div>
+<div class="p" style="left:860px;top:600px"><img src="mi-boss-lmb-3.jpg"></div>
+<div class="p g" style="left:540px;top:600px;background:#1b1b1f;color:#fff"><b style="font-size:30px">OctaBass</b><i>EBS</i><div class="sw"></div></div>
+<div class="p" style="left:220px;top:600px"><img src="mi-caline-m-fuzz.jpg"></div>
+<!-- fila superior, izquierda a derecha: 5..7 -->
+<div class="p" style="left:220px;top:210px"><img src="mi-boss-ceb-3.jpg"></div>
+<div class="p g" style="left:540px;top:210px;background:#1d1a22;color:#fff"><b style="font-size:30px">TremoLo</b><i>EBS</i><div class="sw"></div></div>
+<div class="p" style="left:860px;top:210px"><img src="mi-ehx-memory-boy.jpg"></div>
+<div class="n" style="left:1150px;top:830px">1</div><div class="n" style="left:830px;top:830px">2</div><div class="n" style="left:510px;top:830px">3</div><div class="n" style="left:190px;top:830px">4</div>
+<div class="n" style="left:190px;top:180px">5</div><div class="n" style="left:510px;top:180px">6</div><div class="n" style="left:830px;top:180px">7</div>
+<div class="lab" style="left:1180px;top:878px">Fender PT-100<span>Afinador</span></div>
+<div class="lab" style="left:860px;top:878px">Boss LMB-3<span>Compresor</span></div>
+<div class="lab" style="left:540px;top:878px">EBS OctaBass<span>Octavador</span></div>
+<div class="lab" style="left:220px;top:878px">Caline m-fuzz<span>Fuzz</span></div>
+<div class="lab" style="left:220px;top:488px">Boss CEB-3<span>Chorus</span></div>
+<div class="lab" style="left:540px;top:488px">EBS TremoLo<span>Trémolo</span></div>
+<div class="lab" style="left:860px;top:488px">EHX Memory Boy<span>Delay</span></div>
+
+
+
+<div style="position:absolute;left:1640px;top:150px;width:330px">
+ <div style="height:90px;background:linear-gradient(#2a2a2e,#111);border-radius:10px;border:2px solid #444;display:flex;align-items:center;gap:12px;padding:0 18px;box-shadow:0 10px 30px #000c">
+  <div style="flex:1;height:44px;background:linear-gradient(#cfcfcf,#8a8a8a);border-radius:5px;display:flex;align-items:center;justify-content:space-around;padding:0 8px">
+   <i style="width:16px;height:16px;border-radius:50%;background:#222"></i><i style="width:16px;height:16px;border-radius:50%;background:#222"></i><i style="width:16px;height:16px;border-radius:50%;background:#222"></i><i style="width:16px;height:16px;border-radius:50%;background:#222"></i><i style="width:16px;height:16px;border-radius:50%;background:#222"></i></div></div>
+ <div style="margin-top:8px;height:300px;background:#141414;border-radius:10px;border:2px solid #3a3a3a;box-shadow:0 14px 30px #000c;display:flex;align-items:center;justify-content:center;background-image:radial-gradient(#2c2c2c 2px,transparent 2.5px);background-size:12px 12px">
+  <div style="width:200px;height:200px;border-radius:50%;background:radial-gradient(#3a3a3a,#0c0c0c 70%);border:6px solid #222"></div></div>
+ <div class="lab" style="position:static;width:330px;margin-top:14px">Hartke HA2500<span>Cabezal 250 W · caja 400 W</span></div>
+</div>
+<div style="position:absolute;left:1600px;top:640px;width:410px;height:240px;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px #000c"><img src="mi-bajo-mustang.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+<div class="lab" style="left:1670px;top:892px">Fender Mustang<span>Mi bajo</span></div>
+
+
+</body></html>
