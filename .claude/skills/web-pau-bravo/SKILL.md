@@ -29,21 +29,28 @@ y en que la contraten, y que todo funcione bien en el celular.
 4. Desde el contenedor en la nube, la red bloquea `paubravo007.wordpress.com` (no hay capturas
    con Playwright). Para verificar usa `wpcom-rendered-page-get` (ve la página como visitante).
 
-## Sistema de diseño (v3 "Blanco suizo", desde 12 dic 2026)
+## Sistema de diseño (v4 "Magenta y cielo", desde 12 dic 2026)
 
-Pau pidió algo "moderno y minimalista" y eligió la propuesta B de `propuestas/propuestas-estilo.html`.
-Todo el sitio (9 páginas, header y footer) ya está en v3. Las v1 (noche violeta + Cardo + palabra
-dorada) y v2 ("pedalera" de colores) quedaron descartadas: no volver a ellas.
+Pau eligió la paleta L ("Magenta y cielo") de las propuestas oscuras. Todo el sitio (9 páginas,
+header y footer) ya está en v4. La v3 "Blanco suizo" (blanco, negro e índigo `#4B3BFF`) y las v1/v2
+quedaron descartadas: no volver a ellas. La estructura y la tipografía de la v3 se mantienen; solo
+cambió el color.
 
 | Uso | Color |
 |---|---|
-| Fondo | `#FFFFFF` |
-| Fondo alterno (secciones intercaladas, footer) | `#F4F4F5` |
-| Texto | `#111111` |
-| Texto secundario | `#52525B` |
-| Líneas | `#E4E4E7` |
-| Acento único (índigo eléctrico): links y banda de suscripción | `#4B3BFF` |
-| Cierre oscuro (CTA final, Aurea en Música) | fondo `#111111`, texto `#FFFFFF`, secundario `#D4D4D8` |
+| Fondo | `#1A0F24` |
+| Fondo alterno (secciones intercaladas) | `#22152F` |
+| Cajas / tarjetas | `#2C1C3B` |
+| Líneas | `#36244A` |
+| Texto | `#F4EDF7` |
+| Texto secundario | `#B9A9C4` |
+| Magenta: líneas superiores 2px, bordes de botón secundario, cierres (CTA) | `#B23BC8` |
+| Cielo: links, botón primario, títulos de columnas del footer | `#7FD3F0` |
+| Cierre magenta (CTA final, Aurea en Música) | fondo `#B23BC8`, texto `#FFFFFF`, secundario `#F6E3FA` |
+| Footer | fondo `#120A1A`, línea superior `#36244A` |
+| Banda de suscripción | fondo `#7FD3F0`, texto `#1A0F24`, botón `#1A0F24` con texto blanco |
+
+Las fotos de producto (pedales) conservan fondo `#FFFFFF` en la imagen.
 
 Tipografía:
 - Solo Inter (`"fontFamily":"body"`). Cardo ya no se usa, tampoco en citas (citas: Inter 600).
@@ -52,14 +59,15 @@ Tipografía:
 - Sentence case siempre.
 - Nada de: una sola palabra en otro color/cursiva, etiquetas en mayúsculas sobre títulos,
   "A · B · C", flechas → en links, emojis decorativos. Links y botones dicen la acción.
-- Botones: primario negro `#111111` con texto blanco; secundario blanco con borde 1px `#111111`.
-  Sobre fondo negro, al revés. Radio 8px. No píldoras.
+- Botones: primario cielo `#7FD3F0` con texto `#1A0F24`; secundario con el fondo de la sección,
+  borde 1px `#B23BC8` y texto `#F4EDF7`. Sobre fondo magenta: primario `#1A0F24` con texto blanco,
+  secundario magenta con borde blanco. Radio 8px. No píldoras.
 - Radios: 12px fotos y cajas, 6px portadas de discos.
-- Fotos de portada (cover) con overlay `#111111` al 60% y texto blanco.
-- Lo didáctico va en bloques `core/details` con línea inferior `#E4E4E7`.
+- Fotos de portada (cover) con overlay `#1A0F24` al 60% y texto blanco.
+- Lo didáctico va en bloques `core/details` con línea inferior `#36244A`.
 - Listas (entradas, fechas, proyectos, pedales): filas con línea, no tarjetas.
-- Grupos de 3–4 servicios: columnas con línea superior 2px `#111111`, sin caja.
-- Secciones alternan `#FFFFFF` / `#F4F4F5`, padding 4.5rem arriba y abajo.
+- Grupos de 3–4 servicios: columnas con línea superior 2px `#B23BC8`, sin caja.
+- Secciones alternan `#1A0F24` / `#22152F`, padding 4.5rem arriba y abajo.
 
 Reglas de diseño que Pau ya pidió:
 - **Sin numeración** salvo secuencias reales (pasos del proceso, orden de la pedalera).
