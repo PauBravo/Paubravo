@@ -48,6 +48,8 @@ se listan en Consultoría, sección `#notas`).
 | 120 | Portada disco *Sabiduría Pop* (Flores) | `/wp-content/uploads/2026/11/flores-sabiduria-pop.jpg` |
 | 150 | Logo Aurea Solar lineal (también ícono del sitio) | `/wp-content/uploads/2026/12/aurea-solar-sol-triangulos-aureos.png` |
 | 210 | Logo Aurea Solar cósmico (el nuevo, el que Pau prefiere) | `/wp-content/uploads/2026/12/aurea-solar-perfil-cosmico.png` |
+| 252 | Bajo Fender Mustang Bass PJ blanco, foto de tienda (cuerpo, 620×620) | `/wp-content/uploads/2026/12/fender-mustang-bass-tienda.jpg` |
+| 245 | Pedal EBS OctaBass azul (el de Pau) | `/wp-content/uploads/2026/12/ebs-octabass-azul.jpg` |
 
 Logos fuente en el repo: `logo-aurea/final-c/` (SVG + PNG).
 
