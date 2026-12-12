@@ -29,44 +29,46 @@ y en que la contraten, y que todo funcione bien en el celular.
 4. Desde el contenedor en la nube, la red bloquea `paubravo007.wordpress.com` (no hay capturas
    con Playwright). Para verificar usa `wpcom-rendered-page-get` (ve la página como visitante).
 
-## Sistema de diseño (v2 "pedalera", desde dic 2026)
+## Sistema de diseño (v3 "Blanco suizo", desde 12 dic 2026)
 
-Concepto: cada oficio de Pau es un pedal de color. Lo atrevido está en esos bloques de color;
-todo lo demás es sobrio. La v1 (Cardo + una palabra dorada en cursiva, etiquetas en MAYÚSCULAS,
-tarjetas idénticas, flechas →) quedó descartada por genérica. Inicio ya usa la v2; el resto se migra.
+Pau pidió algo "moderno y minimalista" y eligió la propuesta B de `propuestas/propuestas-estilo.html`.
+Todo el sitio (9 páginas, header y footer) ya está en v3. Las v1 (noche violeta + Cardo + palabra
+dorada) y v2 ("pedalera" de colores) quedaron descartadas: no volver a ellas.
 
 | Uso | Color |
 |---|---|
-| Fondo base (noche violeta, del logo Aurea) | `#1E1640` |
-| Fondo alterno | `#2A2057` |
-| Líneas | `#4A3D85` |
-| Texto | `#F6F2FF` |
-| Texto secundario | `#CFC6EA` |
-| Música (oro) | `#F2B544` |
-| Desarrollo web (azul LMB-3) | `#2FA6D8` |
-| Datos y prevención (verde lima) | `#A3C94A` |
-
-Sobre oro/azul/verde el texto va en `#1E1640`.
+| Fondo | `#FFFFFF` |
+| Fondo alterno (secciones intercaladas, footer) | `#F4F4F5` |
+| Texto | `#111111` |
+| Texto secundario | `#52525B` |
+| Líneas | `#E4E4E7` |
+| Acento único (índigo eléctrico): links y banda de suscripción | `#4B3BFF` |
+| Cierre oscuro (CTA final, Aurea en Música) | fondo `#111111`, texto `#FFFFFF`, secundario `#D4D4D8` |
 
 Tipografía:
-- Títulos: Inter (`"fontFamily":"body"`), peso 800, `letterSpacing` -0.025em, lh 1.05, sentence case.
-  H2: `clamp(1.9rem, 4vw, 2.8rem)`. Frases héroe: `clamp(2rem, 5vw, 3.4rem)`.
-- Cardo solo para citas largas.
+- Solo Inter (`"fontFamily":"body"`). Cardo ya no se usa, tampoco en citas (citas: Inter 600).
+- H1: peso 800, `clamp(2.6rem, 7vw, 4.6rem)`, `letterSpacing` -0.04em, lh 1.
+- H2: peso 800, `clamp(1.9rem, 4vw, 2.8rem)`, -0.035em, lh 1.05. H3: 1.2–1.35rem, 700–800.
+- Sentence case siempre.
 - Nada de: una sola palabra en otro color/cursiva, etiquetas en mayúsculas sobre títulos,
-  "A · B · C", flechas → en links. Links y botones dicen la acción ("Escuchar a Flores").
-- Radios: 12px bloques-pedal y fotos, 8px botones, 6px portadas. No píldoras.
-- Lo didáctico va en bloques `core/details` (pregunta → respuesta al tocar).
-- Listas de entradas: filas con línea inferior, no tarjetas.
+  "A · B · C", flechas → en links, emojis decorativos. Links y botones dicen la acción.
+- Botones: primario negro `#111111` con texto blanco; secundario blanco con borde 1px `#111111`.
+  Sobre fondo negro, al revés. Radio 8px. No píldoras.
+- Radios: 12px fotos y cajas, 6px portadas de discos.
+- Fotos de portada (cover) con overlay `#111111` al 60% y texto blanco.
+- Lo didáctico va en bloques `core/details` con línea inferior `#E4E4E7`.
+- Listas (entradas, fechas, proyectos, pedales): filas con línea, no tarjetas.
+- Grupos de 3–4 servicios: columnas con línea superior 2px `#111111`, sin caja.
+- Secciones alternan `#FFFFFF` / `#F4F4F5`, padding 4.5rem arriba y abajo.
 
 Reglas de diseño que Pau ya pidió:
-- **Sin numeración** (nada de 01, 02, 03 en secciones o proyectos).
-- **Videos en grillas de 3 columnas**; si sobra un hueco, rellénalo con una tarjeta-link (borde punteado).
+- **Sin numeración** salvo secuencias reales (pasos del proceso, orden de la pedalera).
 - **Música en orden cronológico**: Inicios → Colaboraciones (Mamma Soul, en guitarra) → Flores → La Yegua Negra → Aurea Solar → Lecturas performáticas (lo más reciente) → Covers → Pedales.
-- Lo lúdico es bienvenido (pedales como tarjetas de colores con perillas y frases).
+- Columnas con `isStackedOnMobile:false` solo para filas imagen 84px + texto. Nunca para 3–4
+  columnas de texto (en el celular parte las palabras).
 - Páginas usan la plantilla `page-no-title` y tienen `meta.advanced_seo_description`.
 
-Bloques listos para copiar (sección, grilla de 3 videos, tarjeta-link, tarjeta redondeada,
-botones, grilla de entradas del Diario): ver [patterns.md](patterns.md).
+Bloques listos para copiar: ver [patterns.md](patterns.md).
 
 ## Cómo trabajar
 
