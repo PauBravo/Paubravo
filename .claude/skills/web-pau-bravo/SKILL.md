@@ -44,7 +44,7 @@ tarjetas idénticas, flechas →) quedó descartada por genérica. Inicio ya usa
 | Texto secundario | `#CFC6EA` |
 | Música (oro) | `#F2B544` |
 | Desarrollo web (azul LMB-3) | `#2FA6D8` |
-| Datos y prevención (verde OctaBass) | `#A3C94A` |
+| Datos y prevención (verde lima) | `#A3C94A` |
 
 Sobre oro/azul/verde el texto va en `#1E1640`.
 
