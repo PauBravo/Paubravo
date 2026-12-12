@@ -36,7 +36,9 @@ Los índices pueden cambiar: lista las secciones antes de editar.
 ## Entradas publicadas
 
 221 Empiezo este diario (Diario de vida) · 226 Aula Virtual Fundación Mi Casa · 227 Qué necesita la web de una banda ·
-228 Cómo hice este sitio · 229 Migrar un sitio WordPress (226–229 en Desarrollo web).
+228 Cómo hice este sitio · 229 Migrar un sitio WordPress (226–229 en Desarrollo web) ·
+248 Ley 21.719 en simple · 249 Matriz IPER · 250 Prevención en la sala de ensayo (248–250 en Protección de datos y prevención;
+se listan en Consultoría, sección `#notas`).
 
 ## Medios
 
