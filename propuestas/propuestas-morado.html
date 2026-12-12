@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pau Bravo: 4 propuestas de color y letra</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Cardo:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: Inter, system-ui, sans-serif; background: #d9d9de; padding: 24px 16px; color: #111; }
+  .intro { max-width: 760px; margin: 0 auto 20px; }
+  .intro h1 { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; }
+  .intro p { margin-top: 6px; line-height: 1.5; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px; max-width: 1440px; margin: 0 auto; }
+  .card { border-radius: 14px; overflow: hidden; box-shadow: 0 1px 0 rgba(0,0,0,.08); }
+  .label { padding: 14px 18px; background: #fff; color: #111; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .label b { font-size: 1.15rem; }
+  .label span { font-size: .85rem; color: #555; }
+  .site { padding: 22px 20px 26px; min-height: 520px; }
+  .nav { display: flex; justify-content: space-between; font-size: .8rem; padding-bottom: 14px; margin-bottom: 26px; }
+  .hero { line-height: 1.04; }
+  .lead { margin-top: 14px; line-height: 1.6; font-size: .98rem; }
+  .btn { display: inline-block; margin-top: 18px; padding: 12px 18px; border-radius: 8px; font-weight: 700; font-size: .95rem; text-decoration: none; }
+  .row { display: flex; gap: 14px; align-items: center; padding: 12px 0; margin-top: 22px; }
+  .chip { width: 56px; height: 56px; border-radius: 10px; flex: none; }
+  .row p { font-size: .9rem; line-height: 1.4; }
+  .row strong { display: block; font-size: .95rem; }
+  .swatches { display: flex; gap: 6px; padding: 12px 18px 16px; background: #fff; flex-wrap: wrap; }
+  .sw { font-size: .72rem; color: #333; display: flex; align-items: center; gap: 5px; }
+  .sw i { width: 18px; height: 18px; border-radius: 4px; display: inline-block; border: 1px solid rgba(0,0,0,.12); }
+  .quote { margin-top: 22px; font-size: 1.15rem; line-height: 1.45; }
+
+  
+  .bar { display:flex; height:54px; } .bar div { flex:1; } .bar .big { flex:2; }
+
+  .i .site { background:#FAF6FB; color:#2A1033; }
+  .i .nav { border-bottom:1px solid #E6DAEA; color:#5E4A66; }
+  .i .hero { font-weight:800; letter-spacing:-0.035em; font-size:2.5rem; }
+  .i .lead { color:#5E4A66; }
+  .i .btn { background:#7B2D8E; color:#FFFFFF; }
+  .i .btn2 { display:inline-block; margin:18px 0 0 8px; padding:11px 16px; border-radius:8px; font-weight:700; font-size:.95rem; border:1px solid #7B2D8E; color:#2A1033; }
+  .i .row { border-top:1px solid #E6DAEA; }
+  .i .quote { font-weight:600; color:#7B2D8E; }
+  .i .tag { display:inline-block; margin-top:20px; padding:4px 10px; border-radius:6px; background:#E3A81B; color:#2A1033; font-size:.8rem; font-weight:700; }
+
+  .j .site { background:#2B0F33; color:#F7EEF8; }
+  .j .nav { border-bottom:1px solid #4A2655; color:#CDB8D3; }
+  .j .hero { font-weight:800; letter-spacing:-0.035em; font-size:2.5rem; }
+  .j .lead { color:#CDB8D3; }
+  .j .btn { background:#FF7A3D; color:#2B0F33; }
+  .j .btn2 { display:inline-block; margin:18px 0 0 8px; padding:11px 16px; border-radius:8px; font-weight:700; font-size:.95rem; border:1px solid #A64DC0; color:#F7EEF8; }
+  .j .row { border-top:1px solid #4A2655; }
+  .j .quote { font-weight:600; color:#FF7A3D; }
+  .j .tag { display:inline-block; margin-top:20px; padding:4px 10px; border-radius:6px; background:#FF7A3D; color:#2B0F33; font-size:.8rem; font-weight:700; }
+
+  .k .site { background:#F3EEFA; color:#241433; }
+  .k .nav { border-bottom:1px solid #DCD2EA; color:#544766; }
+  .k .hero { font-family: Cardo, serif; font-weight:700; letter-spacing:-0.01em; font-size:2.5rem; }
+  .k .lead { color:#544766; }
+  .k .btn { background:#6A3FB5; color:#FFFFFF; }
+  .k .btn2 { display:inline-block; margin:18px 0 0 8px; padding:11px 16px; border-radius:8px; font-weight:700; font-size:.95rem; border:1px solid #6A3FB5; color:#241433; }
+  .k .row { border-top:1px solid #DCD2EA; }
+  .k .quote { font-weight:600; color:#6A3FB5; }
+  .k .tag { display:inline-block; margin-top:20px; padding:4px 10px; border-radius:6px; background:#2E9E6B; color:#241433; font-size:.8rem; font-weight:700; }
+
+  .l .site { background:#1A0F24; color:#F4EDF7; }
+  .l .nav { border-bottom:1px solid #36244A; color:#B9A9C4; }
+  .l .hero { font-weight:800; letter-spacing:-0.035em; font-size:2.5rem; }
+  .l .lead { color:#B9A9C4; }
+  .l .btn { background:#7FD3F0; color:#1A0F24; }
+  .l .btn2 { display:inline-block; margin:18px 0 0 8px; padding:11px 16px; border-radius:8px; font-weight:700; font-size:.95rem; border:1px solid #B23BC8; color:#F4EDF7; }
+  .l .row { border-top:1px solid #36244A; }
+  .l .quote { font-weight:600; color:#7FD3F0; }
+  .l .tag { display:inline-block; margin-top:20px; padding:4px 10px; border-radius:6px; background:#7FD3F0; color:#1A0F24; font-size:.8rem; font-weight:700; }
+</style>
+</head>
+<body>
+<div class="intro">
+  <h1>Paletas con morado</h1>
+  <p>Como las primeras, pero cada una con morado y un segundo color que lo acompaña. Arriba de cada tarjeta ves la paleta completa. Elige una letra (I, J, K o L) y paso todo el sitio a ella.</p>
+</div>
+<div class="grid">
+
+  <div class="card i">
+    <div class="label"><b>I. Ciruela y mostaza</b><span>Claro, Inter</span></div>
+    <div class="bar"><div class="" style="background:#FAF6FB"></div><div class="big" style="background:#7B2D8E"></div><div class="big" style="background:#E3A81B"></div><div class="" style="background:#2A1033"></div><div class="" style="background:#5E4A66"></div></div>
+    <div class="site">
+      <div class="nav"><span>Pau Bravo</span><span>Música  Web  Datos</span></div>
+      <div class="hero">Toco el bajo y hago sitios web.</div>
+      <p class="lead">Vivo en Valparaíso. Toco en Flores y La Yegua Negra, y cuido los datos de tu empresa.</p>
+      <a class="btn">Escuchar a Flores</a><a class="btn2">Ver fechas</a>
+      <div class="row"><div class="chip" style="background:#7B2D8E"></div><p><strong>Música</strong>Bajo eléctrico, sesiones y en vivo.</p></div>
+      <div class="row"><div class="chip" style="background:#E3A81B"></div><p><strong>Datos y prevención</strong>Ley 21.719, explicada en simple.</p></div>
+      <span class="tag">19 dic, Viña del Mar</span>
+      <p class="quote">“La música es donde me siento más libre.”</p>
+    </div>
+    <div class="swatches"><span class="sw"><i style="background:#FAF6FB"></i>#FAF6FB</span><span class="sw"><i style="background:#7B2D8E"></i>#7B2D8E</span><span class="sw"><i style="background:#E3A81B"></i>#E3A81B</span><span class="sw"><i style="background:#2A1033"></i>#2A1033</span><span class="sw"><i style="background:#5E4A66"></i>#5E4A66</span></div>
+  </div>
+
+  <div class="card j">
+    <div class="label"><b>J. Uva y mandarina</b><span>Oscuro, Inter</span></div>
+    <div class="bar"><div class="" style="background:#2B0F33"></div><div class="big" style="background:#A64DC0"></div><div class="big" style="background:#FF7A3D"></div><div class="" style="background:#F7EEF8"></div><div class="" style="background:#CDB8D3"></div></div>
+    <div class="site">
+      <div class="nav"><span>Pau Bravo</span><span>Música  Web  Datos</span></div>
+      <div class="hero">Toco el bajo y hago sitios web.</div>
+      <p class="lead">Vivo en Valparaíso. Toco en Flores y La Yegua Negra, y cuido los datos de tu empresa.</p>
+      <a class="btn">Escuchar a Flores</a><a class="btn2">Ver fechas</a>
+      <div class="row"><div class="chip" style="background:#A64DC0"></div><p><strong>Música</strong>Bajo eléctrico, sesiones y en vivo.</p></div>
+      <div class="row"><div class="chip" style="background:#FF7A3D"></div><p><strong>Datos y prevención</strong>Ley 21.719, explicada en simple.</p></div>
+      <span class="tag">19 dic, Viña del Mar</span>
+      <p class="quote">“La música es donde me siento más libre.”</p>
+    </div>
+    <div class="swatches"><span class="sw"><i style="background:#2B0F33"></i>#2B0F33</span><span class="sw"><i style="background:#A64DC0"></i>#A64DC0</span><span class="sw"><i style="background:#FF7A3D"></i>#FF7A3D</span><span class="sw"><i style="background:#F7EEF8"></i>#F7EEF8</span><span class="sw"><i style="background:#CDB8D3"></i>#CDB8D3</span></div>
+  </div>
+
+  <div class="card k">
+    <div class="label"><b>K. Lavanda y verde</b><span>Claro, Cardo en títulos</span></div>
+    <div class="bar"><div class="" style="background:#F3EEFA"></div><div class="big" style="background:#6A3FB5"></div><div class="big" style="background:#2E9E6B"></div><div class="" style="background:#241433"></div><div class="" style="background:#544766"></div></div>
+    <div class="site">
+      <div class="nav"><span>Pau Bravo</span><span>Música  Web  Datos</span></div>
+      <div class="hero">Toco el bajo y hago sitios web.</div>
+      <p class="lead">Vivo en Valparaíso. Toco en Flores y La Yegua Negra, y cuido los datos de tu empresa.</p>
+      <a class="btn">Escuchar a Flores</a><a class="btn2">Ver fechas</a>
+      <div class="row"><div class="chip" style="background:#6A3FB5"></div><p><strong>Música</strong>Bajo eléctrico, sesiones y en vivo.</p></div>
+      <div class="row"><div class="chip" style="background:#2E9E6B"></div><p><strong>Datos y prevención</strong>Ley 21.719, explicada en simple.</p></div>
+      <span class="tag">19 dic, Viña del Mar</span>
+      <p class="quote">“La música es donde me siento más libre.”</p>
+    </div>
+    <div class="swatches"><span class="sw"><i style="background:#F3EEFA"></i>#F3EEFA</span><span class="sw"><i style="background:#6A3FB5"></i>#6A3FB5</span><span class="sw"><i style="background:#2E9E6B"></i>#2E9E6B</span><span class="sw"><i style="background:#241433"></i>#241433</span><span class="sw"><i style="background:#544766"></i>#544766</span></div>
+  </div>
+
+  <div class="card l">
+    <div class="label"><b>L. Magenta y cielo</b><span>Oscuro, Inter</span></div>
+    <div class="bar"><div class="" style="background:#1A0F24"></div><div class="big" style="background:#B23BC8"></div><div class="big" style="background:#7FD3F0"></div><div class="" style="background:#F4EDF7"></div><div class="" style="background:#B9A9C4"></div></div>
+    <div class="site">
+      <div class="nav"><span>Pau Bravo</span><span>Música  Web  Datos</span></div>
+      <div class="hero">Toco el bajo y hago sitios web.</div>
+      <p class="lead">Vivo en Valparaíso. Toco en Flores y La Yegua Negra, y cuido los datos de tu empresa.</p>
+      <a class="btn">Escuchar a Flores</a><a class="btn2">Ver fechas</a>
+      <div class="row"><div class="chip" style="background:#B23BC8"></div><p><strong>Música</strong>Bajo eléctrico, sesiones y en vivo.</p></div>
+      <div class="row"><div class="chip" style="background:#7FD3F0"></div><p><strong>Datos y prevención</strong>Ley 21.719, explicada en simple.</p></div>
+      <span class="tag">19 dic, Viña del Mar</span>
+      <p class="quote">“La música es donde me siento más libre.”</p>
+    </div>
+    <div class="swatches"><span class="sw"><i style="background:#1A0F24"></i>#1A0F24</span><span class="sw"><i style="background:#B23BC8"></i>#B23BC8</span><span class="sw"><i style="background:#7FD3F0"></i>#7FD3F0</span><span class="sw"><i style="background:#F4EDF7"></i>#F4EDF7</span><span class="sw"><i style="background:#B9A9C4"></i>#B9A9C4</span></div>
+  </div>
+
+</div>
+</body>
+</html>
