@@ -29,33 +29,40 @@ y en que la contraten, y que todo funcione bien en el celular.
 4. Desde el contenedor en la nube, la red bloquea `paubravo007.wordpress.com` (no hay capturas
    con Playwright). Para verificar usa `wpcom-rendered-page-get` (ve la página como visitante).
 
-## Sistema de diseño
+## Sistema de diseño (v2 "pedalera", desde dic 2026)
 
-Paleta (siempre estos valores):
+Concepto: cada oficio de Pau es un pedal de color. Lo atrevido está en esos bloques de color;
+todo lo demás es sobrio. La v1 (Cardo + una palabra dorada en cursiva, etiquetas en MAYÚSCULAS,
+tarjetas idénticas, flechas →) quedó descartada por genérica. Inicio ya usa la v2; el resto se migra.
 
 | Uso | Color |
 |---|---|
-| Fondo principal (noche) | `#0F0B1A` |
-| Fondo de tarjetas / secciones alternas | `#1A1033` |
-| Texto | `#F2EEF7` |
-| Etiquetas y detalles (lila) | `#C9A8FF` |
-| Destacado, links, botones (dorado) | `#E8B04B` |
-| Líneas y bordes (violeta) | `#3B1F6E` |
-| Texto secundario (gris) | `#A59FB3` |
+| Fondo base (noche violeta, del logo Aurea) | `#1E1640` |
+| Fondo alterno | `#2A2057` |
+| Líneas | `#4A3D85` |
+| Texto | `#F6F2FF` |
+| Texto secundario | `#CFC6EA` |
+| Música (oro) | `#F2B544` |
+| Desarrollo web (azul LMB-3) | `#2FA6D8` |
+| Datos y prevención (verde OctaBass) | `#A3C94A` |
+
+Sobre oro/azul/verde el texto va en `#1E1640`.
 
 Tipografía:
-- Títulos y frases destacadas: `"fontFamily":"heading"` (Cardo, serif) → clase `has-heading-font-family`, peso 400.
-- Texto: Inter (por defecto del tema).
-- Etiqueta sobre títulos: 0.75rem, MAYÚSCULAS, `letterSpacing` 0.35em, color lila.
-- H2 de sección: `clamp(2.4rem, 5.5vw, 3.8rem)`, ls 0.04em, lh 1.05; una palabra en dorado con `<span style="color:#E8B04B" class="has-inline-color">`.
-- Links tipo CTA: 0.75rem, mayúsculas, ls 0.3em, terminan en "→".
+- Títulos: Inter (`"fontFamily":"body"`), peso 800, `letterSpacing` -0.025em, lh 1.05, sentence case.
+  H2: `clamp(1.9rem, 4vw, 2.8rem)`. Frases héroe: `clamp(2rem, 5vw, 3.4rem)`.
+- Cardo solo para citas largas.
+- Nada de: una sola palabra en otro color/cursiva, etiquetas en mayúsculas sobre títulos,
+  "A · B · C", flechas → en links. Links y botones dicen la acción ("Escuchar a Flores").
+- Radios: 12px bloques-pedal y fotos, 8px botones, 6px portadas. No píldoras.
+- Lo didáctico va en bloques `core/details` (pregunta → respuesta al tocar).
+- Listas de entradas: filas con línea inferior, no tarjetas.
 
 Reglas de diseño que Pau ya pidió:
 - **Sin numeración** (nada de 01, 02, 03 en secciones o proyectos).
 - **Videos en grillas de 3 columnas**; si sobra un hueco, rellénalo con una tarjeta-link (borde punteado).
 - **Música en orden cronológico**: Inicios → Colaboraciones (Mamma Soul, en guitarra) → Flores → La Yegua Negra → Aurea Solar → Lecturas performáticas (lo más reciente) → Covers → Pedales.
 - Lo lúdico es bienvenido (pedales como tarjetas de colores con perillas y frases).
-- Estilo moderno: bordes redondeados (20–28px) en tarjetas de Contacto, botones píldora (`999px`).
 - Páginas usan la plantilla `page-no-title` y tienen `meta.advanced_seo_description`.
 
 Bloques listos para copiar (sección, grilla de 3 videos, tarjeta-link, tarjeta redondeada,
