@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pau Bravo: 4 propuestas de color y letra</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Cardo:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: Inter, system-ui, sans-serif; background: #d9d9de; padding: 24px 16px; color: #111; }
+  .intro { max-width: 760px; margin: 0 auto 20px; }
+  .intro h1 { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; }
+  .intro p { margin-top: 6px; line-height: 1.5; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px; max-width: 1440px; margin: 0 auto; }
+  .card { border-radius: 14px; overflow: hidden; box-shadow: 0 1px 0 rgba(0,0,0,.08); }
+  .label { padding: 14px 18px; background: #fff; color: #111; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .label b { font-size: 1.15rem; }
+  .label span { font-size: .85rem; color: #555; }
+  .site { padding: 22px 20px 26px; min-height: 520px; }
+  .nav { display: flex; justify-content: space-between; font-size: .8rem; padding-bottom: 14px; margin-bottom: 26px; }
+  .hero { line-height: 1.04; }
+  .lead { margin-top: 14px; line-height: 1.6; font-size: .98rem; }
+  .btn { display: inline-block; margin-top: 18px; padding: 12px 18px; border-radius: 8px; font-weight: 700; font-size: .95rem; text-decoration: none; }
+  .row { display: flex; gap: 14px; align-items: center; padding: 12px 0; margin-top: 22px; }
+  .chip { width: 56px; height: 56px; border-radius: 10px; flex: none; }
+  .row p { font-size: .9rem; line-height: 1.4; }
+  .row strong { display: block; font-size: .95rem; }
+  .swatches { display: flex; gap: 6px; padding: 12px 18px 16px; background: #fff; flex-wrap: wrap; }
+  .sw { font-size: .72rem; color: #333; display: flex; align-items: center; gap: 5px; }
+  .sw i { width: 18px; height: 18px; border-radius: 4px; display: inline-block; border: 1px solid rgba(0,0,0,.12); }
+  .quote { margin-top: 22px; font-size: 1.15rem; line-height: 1.45; }
+
+  
+  /* E: Pacífico */
+  .e .site { background: #0E2F33; color: #EAF4F2; }
+  .e .nav { border-bottom: 1px solid #24494D; color: #A9C7C2; }
+  .e .hero { font-family: Cardo, serif; font-weight: 700; font-size: 2.7rem; letter-spacing: -0.01em; }
+  .e .lead { color: #B7D1CC; }
+  .e .btn { background: #6FE3C9; color: #0E2F33; }
+  .e .row { border-top: 1px solid #24494D; }
+  .e .quote { font-family: Cardo, serif; font-style: italic; color: #6FE3C9; }
+
+  /* F: Rosa grunge */
+  .f .site { background: #F7E8EC; color: #1B1B1B; }
+  .f .nav { border-bottom: 2px solid #1B1B1B; color: #1B1B1B; font-weight: 600; }
+  .f .hero { font-weight: 800; font-size: 2.9rem; letter-spacing: -0.05em; line-height: .98; }
+  .f .lead { color: #4A3A3F; }
+  .f .btn { background: #1B1B1B; color: #F7E8EC; border-radius: 0; }
+  .f .row { border-top: 2px solid #1B1B1B; }
+  .f .chip { border-radius: 0; }
+  .f .quote { font-weight: 800; color: #D6336C; letter-spacing: -0.02em; }
+
+  /* G: Partitura */
+  .g .site { background: #FFFFFF; color: #1A1A1A; }
+  .g .nav { border-bottom: 1px solid #DADADA; color: #555; font-family: Cardo, serif; font-size: .9rem; }
+  .g .hero { font-family: Cardo, serif; font-weight: 400; font-size: 2.8rem; line-height: 1.08; }
+  .g .lead { color: #444; }
+  .g .btn { background: #1E6B4A; color: #fff; }
+  .g .row { border-top: 1px solid #DADADA; }
+  .g .quote { font-family: Cardo, serif; font-style: italic; color: #1E6B4A; font-size: 1.3rem; }
+
+  /* H: Ámbar de sala */
+  .h .site { background: #17120E; color: #F3EAE0; }
+  .h .nav { border-bottom: 1px solid #3A2E24; color: #B8A895; }
+  .h .hero { font-weight: 800; font-size: 2.5rem; letter-spacing: -0.035em; }
+  .h .lead { color: #C9BBA8; }
+  .h .btn { background: #FF9F1C; color: #17120E; }
+  .h .row { border-top: 1px solid #3A2E24; }
+  .h .quote { font-weight: 600; color: #FF9F1C; }
+</style>
+</head>
+<body>
+<div class="intro">
+  <h1>4 propuestas más para tu web</h1>
+  <p>Siguen la misma idea: minimalistas, con un solo color de acento. Hoy el sitio está en B, Blanco suizo. Si te gusta una de estas (E, F, G o H), paso todo el sitio a ella. En el plan gratis solo se pueden usar dos letras: Inter y Cardo.</p>
+</div>
+<div class="grid">
+
+  <div class="card e">
+    <div class="label"><b>E. Pacífico</b><span>Cardo en títulos + Inter</span></div>
+    <div class="site">
+      <div class="nav"><span>Pau Bravo</span><span>Música  Web  Datos</span></div>
+      <div class="hero">Toco el bajo y hago sitios web.</div>
+      <p class="lead">Vivo en Valparaíso. Toco en Flores y La Yegua Negra, y cuido los datos de tu empresa.</p>
+      <a class="btn">Escuchar a Flores</a>
+      <div class="row"><div class="chip" style="background:#6FE3C9"></div><p><strong>Música</strong>Bajo eléctrico, sesiones y en vivo.</p></div>
+      <p class="quote">“La música es donde me siento más libre.”</p>
+    </div>
+    <div class="swatches"><span class="sw"><i style="background:#0E2F33"></i>#0E2F33</span><span class="sw"><i style="background:#6FE3C9"></i>#6FE3C9</span><span class="sw"><i style="background:#EAF4F2"></i>#EAF4F2</span><span class="sw"><i style="background:#B7D1CC"></i>#B7D1CC</span></div>
+  </div>
+
+  <div class="card f">
+    <div class="label"><b>F. Rosa grunge</b><span>Inter enorme, bordes rectos</span></div>
+    <div class="site">
+      <div class="nav"><span>Pau Bravo</span><span>Música  Web  Datos</span></div>
+      <div class="hero">Toco el bajo y hago sitios web.</div>
+      <p class="lead">Vivo en Valparaíso. Toco en Flores y La Yegua Negra, y cuido los datos de tu empresa.</p>
+      <a class="btn">Escuchar a Flores</a>
+      <div class="row"><div class="chip" style="background:#D6336C"></div><p><strong>Música</strong>Bajo eléctrico, sesiones y en vivo.</p></div>
+      <p class="quote">“La música es donde me siento más libre.”</p>
+    </div>
+    <div class="swatches"><span class="sw"><i style="background:#F7E8EC"></i>#F7E8EC</span><span class="sw"><i style="background:#1B1B1B"></i>#1B1B1B</span><span class="sw"><i style="background:#D6336C"></i>#D6336C</span><span class="sw"><i style="background:#4A3A3F"></i>#4A3A3F</span></div>
+  </div>
+
+  <div class="card g">
+    <div class="label"><b>G. Partitura</b><span>Cardo clásico + Inter</span></div>
+    <div class="site">
+      <div class="nav"><span>Pau Bravo</span><span>Música  Web  Datos</span></div>
+      <div class="hero">Toco el bajo y hago sitios web.</div>
+      <p class="lead">Vivo en Valparaíso. Toco en Flores y La Yegua Negra, y cuido los datos de tu empresa.</p>
+      <a class="btn">Escuchar a Flores</a>
+      <div class="row"><div class="chip" style="background:#1E6B4A"></div><p><strong>Música</strong>Bajo eléctrico, sesiones y en vivo.</p></div>
+      <p class="quote">“La música es donde me siento más libre.”</p>
+    </div>
+    <div class="swatches"><span class="sw"><i style="background:#FFFFFF"></i>#FFFFFF</span><span class="sw"><i style="background:#1A1A1A"></i>#1A1A1A</span><span class="sw"><i style="background:#1E6B4A"></i>#1E6B4A</span><span class="sw"><i style="background:#DADADA"></i>#DADADA</span></div>
+  </div>
+
+  <div class="card h">
+    <div class="label"><b>H. Ámbar de sala</b><span>Solo Inter, cálido y oscuro</span></div>
+    <div class="site">
+      <div class="nav"><span>Pau Bravo</span><span>Música  Web  Datos</span></div>
+      <div class="hero">Toco el bajo y hago sitios web.</div>
+      <p class="lead">Vivo en Valparaíso. Toco en Flores y La Yegua Negra, y cuido los datos de tu empresa.</p>
+      <a class="btn">Escuchar a Flores</a>
+      <div class="row"><div class="chip" style="background:#FF9F1C"></div><p><strong>Música</strong>Bajo eléctrico, sesiones y en vivo.</p></div>
+      <p class="quote">“La música es donde me siento más libre.”</p>
+    </div>
+    <div class="swatches"><span class="sw"><i style="background:#17120E"></i>#17120E</span><span class="sw"><i style="background:#FF9F1C"></i>#FF9F1C</span><span class="sw"><i style="background:#F3EAE0"></i>#F3EAE0</span><span class="sw"><i style="background:#C9BBA8"></i>#C9BBA8</span></div>
+  </div>
+
+</div>
+</body>
+</html>
