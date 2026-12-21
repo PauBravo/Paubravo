@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Ajustes Flores · aire libre</title><style>
+*{box-sizing:border-box;margin:0}body{background:#0F0B1A;color:#F2EEF7;font-family:Inter,Arial,sans-serif;width:1080px;padding:50px 40px}
+h1{font-weight:300;letter-spacing:.15em;font-size:34px}h1 b{color:#E8B04B;font-weight:400}
+.sub{color:#A59FB3;margin:8px 0 30px;font-size:18px}
+.row{display:flex;gap:28px;align-items:center;background:#17121F;border-radius:20px;padding:22px;margin-bottom:18px}
+.ped{width:330px;flex:none;border-radius:16px;padding:18px 14px 16px;box-shadow:0 10px 24px #000a;text-align:center}
+.ks{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.k{width:70px;text-align:center;font-size:11px;font-weight:700;letter-spacing:.04em}
+.k svg{display:block;margin:0 auto 4px}
+.name{margin-top:12px;font-size:22px;font-weight:800}.brand{font-size:12px;letter-spacing:.25em;opacity:.75}
+.txt h2{font-size:23px;margin-bottom:6px}.txt h2 span{color:#E8B04B;font-size:15px;font-weight:600;letter-spacing:.15em;margin-left:8px}
+.txt p{color:#CFC6DB;font-size:17px;line-height:1.45}.txt em{color:#7FD3F0;font-style:normal;font-weight:700}
+.n{display:inline-flex;width:34px;height:34px;border-radius:50%;background:#F2EEF7;color:#0F0B1A;font-weight:800;align-items:center;justify-content:center;margin-right:8px}
+.foot{color:#A59FB3;font-size:16px;margin-top:24px;line-height:1.5}
+</style></head><body>
+<h1>FLORES · <b>AIRE LIBRE</b></h1>
+<p class="sub">Punto de partida de cada perilla. La rayita blanca indica hacia dónde apunta, como un reloj (12 = al medio).</p>
+<div id="list"></div>
+<p class="foot">Regla de oro: cada pedal encendido debe sonar <b>igual de fuerte</b> que apagado (ajusta LEVEL).<br>Al aire libre los efectos se pierden con el viento: mejor poco y claro que mucho y embarrado.</p>
+<script>
+// hora del reloj -> ángulo (7 = mínimo, 12 = medio, 5 = máximo)
+function knob(h,label,col,ind){const a=((h%12)*30)*Math.PI/180;const x=30+18*Math.sin(a),y=30-18*Math.cos(a);
+return `<div class="k" style="color:${ind}"><svg width="60" height="60"><circle cx="30" cy="30" r="24" fill="${col}" stroke="#0006" stroke-width="3"/><line x1="30" y1="30" x2="${x}" y2="${y}" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>${label}<br><span style="opacity:.7">${h} h</span></div>`}
+function sw(label,pos,ind){return `<div class="k" style="color:${ind}"><svg width="60" height="60"><rect x="18" y="8" width="24" height="44" rx="6" fill="#222"/><rect x="21" y="${pos=='arriba'?11:pos=='medio'?22:33}" width="18" height="16" rx="4" fill="#ddd"/></svg>${label}</div>`}
+const P=[
+{n:1,name:'PT-100',brand:'FENDER',bg:'#1b1a20',fg:'#eee',kc:'#444',ks:[],t:'Afinador',d:'Afina <em>antes de cada tema</em>. Al sol y con el calor las cuerdas se desafinan más rápido.'},
+{n:2,name:'LMB-3',brand:'BOSS · LIMITER ENHANCER',bg:'#9fd0d6',fg:'#123',kc:'#222',ks:[[12,'LEVEL'],[10,'ENHANCE'],[11,'RATIO'],[11,'THSHD']],t:'Compresor',d:'<em>Siempre encendido.</em> Empareja el volumen de cada nota para que el bajo se escuche parejo lejos del escenario. Enhance poquito: da brillo sin soplido.'},
+{n:3,name:'OctaBass',brand:'EBS · BLUE LABEL',bg:'#1f4fa8',fg:'#fff',kc:'#111',ks:[[12,'NORMAL'],[10,'OCTAVE'],[1,'TONE']],sw:['RANGE','abajo'],t:'Octavador',d:'Octava <em>más baja que el sonido directo</em>. Afuera los subgraves se van y gastan potencia del ampli. Tone hacia la derecha = octava más definida. Range en LOW si tocas abajo en el diapasón.'},
+{n:4,name:'m:fuzz',brand:'CALINE · CLASSIC FUZZ',bg:'#c8382c',fg:'#fff',kc:'#111',ks:[[11,'LEVEL'],[12,'FUZZ'],[1,'TONE']],t:'Fuzz',d:'Level en 11 para que no salte de volumen. <em>Tone a la 1</em>: un poco más brillante para que el fuzz corte entre la guitarra al aire libre.'},
+{n:5,name:'CEB-3',brand:'BOSS · BASS CHORUS',bg:'#a9c9e0',fg:'#123',kc:'#222',ks:[[12,'E.LEVEL'],[9,'LOW FILT.'],[9,'RATE'],[11,'DEPTH']],t:'Chorus',d:'<em>Low Filter hacia CUT (9 h)</em>: los graves quedan firmes y solo los agudos se mueven. Rate lento para pop.'},
+{n:6,name:'TremoLo',brand:'EBS',bg:'#1d1a22',fg:'#fff',kc:'#333',ks:[],t:'Trémolo',d:'Úsalo solo en partes puntuales. Al aire libre <em>baja un poco la profundidad</em> respecto a una sala, porque se escucha como cortes de volumen.'},
+{n:7,name:'Memory Boy',brand:'ELECTRO-HARMONIX · ANALOG DELAY',bg:'#c9c9c9',fg:'#111',kc:'#111',ks:[[10,'DELAY'],[9,'DEPTH'],[10,'BLEND'],[9,'FEEDBACK']],sw:['CHORUS','abajo'],t:'Delay',d:'<em>Blend bajo y pocas repeticiones.</em> Afuera no hay rebote natural, pero mucho delay en el bajo embarra la mezcla y la batería.'}];
+document.getElementById('list').innerHTML=P.map(p=>`<div class="row"><div class="ped" style="background:${p.bg};color:${p.fg}"><div class="ks">${p.ks.map(k=>knob(k[0],k[1],p.kc,p.fg)).join('')}${p.sw?sw(p.sw[0],p.sw[1],p.fg):''}${!p.ks.length?'<div style="height:60px;display:flex;align-items:center;font:700 30px monospace;color:#4f6">♪</div>':''}</div><div class="name">${p.name}</div><div class="brand">${p.brand}</div></div><div class="txt"><h2><span class="n">${p.n}</span>${p.t}</h2><p>${p.d}</p></div></div>`).join('');
+</script></body></html>

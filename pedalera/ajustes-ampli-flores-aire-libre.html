@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Ampli Bugera · Flores aire libre</title><style>
+*{box-sizing:border-box;margin:0}body{background:#0F0B1A;color:#F2EEF7;font-family:Inter,Arial,sans-serif;width:1080px;padding:50px 40px}
+h1{font-weight:300;letter-spacing:.15em;font-size:34px}h1 b{color:#E8B04B;font-weight:400}
+.sub{color:#A59FB3;margin:8px 0 26px;font-size:18px}
+.panel{background:linear-gradient(#d9d9d9,#b9b9b9);border-radius:18px;padding:20px 22px 24px;box-shadow:0 14px 30px #000c;color:#111}
+.top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}.top b{font:italic 700 34px Georgia,serif}.top i{font-style:normal;font-weight:700;letter-spacing:.12em;font-size:15px}
+.strip{background:#151515;border-radius:12px;padding:18px 12px;color:#eee}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 6px}
+.k{text-align:center;font-size:14px;font-weight:700;letter-spacing:.05em}.k small{display:block;font-weight:600;color:#E8B04B;font-size:15px;margin-top:2px}
+.k svg{display:block;margin:0 auto 6px}
+.btn{display:inline-block;width:34px;height:20px;border-radius:5px;background:#555;margin:2px 0 6px;border:2px solid #777}.btn.on{background:#E8B04B;border-color:#E8B04B;box-shadow:0 0 10px #E8B04B}
+h2{font-size:22px;margin:30px 0 12px;letter-spacing:.06em}h2 span{color:#E8B04B}
+.eq{display:flex;justify-content:space-between;gap:4px;background:#151515;border-radius:12px;padding:20px 18px 14px}
+.s{text-align:center;width:86px;font-weight:700;font-size:15px}
+.track{position:relative;width:12px;height:240px;margin:0 auto 10px;background:#333;border-radius:6px}
+.mid{position:absolute;left:-14px;right:-14px;top:119px;height:2px;background:#666}
+.cap{position:absolute;left:-15px;width:42px;height:22px;border-radius:4px;background:#eee;border:2px solid #999}
+.cap.cut{background:#7FD3F0;border-color:#7FD3F0}.cap.up{background:#E8B04B;border-color:#E8B04B}
+.v{display:block;color:#E8B04B;font-size:17px;margin-top:3px}.v.c{color:#7FD3F0}
+ul{margin-top:24px;padding-left:22px;color:#CFC6DB;font-size:18px;line-height:1.55}ul b{color:#F2EEF7}
+.leg{color:#A59FB3;font-size:15px;margin-top:8px}
+</style></head><body>
+<h1>AMPLI · <b>FLORES AL AIRE LIBRE</b></h1>
+<p class="sub">Bugera BVP5500 · punto de partida. Ajusta primero sin pedales.</p>
+<div class="panel"><div class="top"><i>VALVE BASS AMPLIFIER · BVP5500</i><b>Bugera</b></div>
+<div class="strip"><div class="grid" id="k"></div></div></div>
+<h2>ECUALIZADOR GRÁFICO <span>(botón EQ encendido)</span></h2>
+<div class="eq" id="eq"></div>
+<p class="leg">Celeste = se baja · Dorado = se sube · Blanco = al medio (0)</p>
+<ul>
+<li><b>Gain:</b> toca fuerte y súbelo hasta que la luz CLIP parpadee apenas; luego bájalo un poquito.</li>
+<li><b>-15 dB:</b> solo si el bajo o los pedales llegan muy fuerte.</li>
+<li><b>Master:</b> parte bajo y súbelo hasta el volumen de la banda. Enciende el ampli con el Master en 0.</li>
+<li><b>Si sales por la mesa (DI):</b> baja el 60 a 0; los graves los da el sonido del evento.</li>
+<li><b>Prueba desde el público</b>, a unos 10 m. Cambios de 2–3 dB, no más.</li>
+</ul>
+<script>
+// 0..10 -> ángulo: 0 = -135°, 10 = +135°
+function knob(v,label,note){const a=(-135+v*27)*Math.PI/180;const x=40+24*Math.sin(a),y=40-24*Math.cos(a);
+return `<div class="k"><svg width="80" height="80"><circle cx="40" cy="40" r="32" fill="#0b0b0b" stroke="#444" stroke-width="3"/><line x1="40" y1="40" x2="${x}" y2="${y}" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>${label}<small>${note}</small></div>`}
+function btn(label,on){return `<div class="k"><div style="height:80px;display:flex;align-items:center;justify-content:center"><span class="btn ${on?'on':''}"></span></div>${label}<small>${on?'ENCENDIDO':'apagado'}</small></div>`}
+function freq(){const f=['220','450','800','1K6','3K','8K'];return `<div class="k"><svg width="80" height="80"><circle cx="40" cy="40" r="32" fill="#0b0b0b" stroke="#444" stroke-width="3"/><line x1="40" y1="40" x2="${40+24*Math.sin(-.2)}" y2="${40-24*Math.cos(-.2)}" stroke="#E8B04B" stroke-width="6" stroke-linecap="round"/></svg>FREQUENCY<small>800 Hz</small></div>`}
+document.getElementById('k').innerHTML=[btn('BRIGHT',false),btn('-15 dB',false),knob(4,'GAIN','hasta CLIP'),btn('ULTRA LOW',false),
+btn('ULTRA HIGH',false),knob(6,'BASS','6'),knob(6,'MID','6'),freq(),
+knob(5,'TREBLE','5'),knob(3,'MASTER','a gusto'),knob(2.5,'VALVE DRIVE','2–3'),btn('EQ',true)].join('');
+const eq=[['33',-6],['60',2],['150',2],['300',0],['600',1],['900',2],['2K',1],['5K',0],['8K',-2],['LEVEL',0]];
+document.getElementById('eq').innerHTML=eq.map(([f,v])=>{const top=119-v*(110/12)-11;const cls=v<0?'cut':v>0?'up':'';
+return `<div class="s"${f=='LEVEL'?' style="border-left:2px solid #444"':''}><div class="track"><div class="mid"></div><div class="cap ${cls}" style="top:${top}px"></div></div>${f}<span class="v ${v<0?'c':''}">${v>0?'+':''}${v} dB</span></div>`}).join('');
+</script></body></html>
